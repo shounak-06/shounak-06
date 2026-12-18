@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm SHOUNAK 👋<br><br>2nd-year Computer Science & Engineering student at **Kalyani Government Engineering College**, curious about AI/ML and building things that work.<br><br>## 🔭 What I'm up to<br>- 🎓 Studying CSE at Kalyani Government Engineering College (2nd year)<br>- 💻 Writing code in **C** and **Python**<br>- 🧩 Solving **DSA** problems (70+ done, still going)<br>- 🛠️ Building hands-on projects to turn what I learn into something real<br>- 🤖 Exploring **Artificial Intelligence & Machine Learning**
+# Hi, I'm SHOUNAK 👋<br><br>2nd-year Computer Science & Engineering student at **Kalyani Government Engineering College**, curious about AI/ML and building things that work.<br><br>## 🔭 What I'm up to<br>- 🎓 Studying CSE at Kalyani Government Engineering College (2nd year)<br>- 💻 Writing code in **C** and **Python**<br>- 🧩 Solving **DSA** problems (75+ done, still going)<br>- 🛠️ Building hands-on projects to turn what I learn into something real<br>- 🤖 Exploring **Artificial Intelligence & Machine Learning**
 
 
 ## 🌐 Socials:
